@@ -1,0 +1,27 @@
+# Data
+Data/
+__pycache__/
+
+
+# Jupyter
+*.ipynb_checkpoints
+
+
+
+# Large files
+*.tif
+*.shp
+*.dbf
+*.shx
+*.prj
+*.csv
+*.geojsons
+
+config/secrets.yml
+
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.DS_Store
+.env
